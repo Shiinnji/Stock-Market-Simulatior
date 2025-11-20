@@ -1,0 +1,11 @@
+print(f"{'Your funds:' :<20} x")
+print("-" * 33)
+print("{:^33}".format("Menu"))
+print("1. Display stocks")
+print("2. Purchase stocks")
+print("3. Sell stocks")
+print("4. Observe portfolio")
+print("5. Save portfolio")
+print("6. Exit\n")
+
+UserNumber = input("Select menu number:")
